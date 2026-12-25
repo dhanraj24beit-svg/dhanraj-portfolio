@@ -1,47 +1,57 @@
-
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap");
-
 :root {
-  font-family: "DM Sans", sans-serif;
-  color: #252923;
-  background: #f8f8f5;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  --background: #f8f8f5;
-  --foreground: #252923;
-  --muted: #777b73;
-  --accent: #687d59;
-  --border: #e5e6df;
-  --mono: "DM Mono", monospace;
+  --bg-deep: #070908;
+  --bg-charcoal: #0b0d0c;
+  --bg-surface: #111513;
+  --bg-surface-2: #171c19;
+  --text-primary: #f4f6f4;
+  --text-secondary: #9da6a0;
+  --text-muted: #6c756f;
+  --accent-emerald: #34d399;
+  --accent-lime: #a3e635;
+  --accent-dim: rgba(52, 211, 153, 0.14);
+  --border-subtle: rgba(244, 246, 244, 0.08);
+  --border-strong: rgba(52, 211, 153, 0.3);
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 84px;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
   margin: 0;
   min-width: 320px;
-  background: var(--background);
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  overflow-x: clip;
+  line-height: 1.6;
 }
 
-body,
-button,
-a {
-  font-family: "DM Sans", sans-serif;
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  letter-spacing: -0.03em;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+p {
+  margin: 0;
 }
 
 a {
@@ -50,10 +60,28 @@ a {
 }
 
 button {
+  font-family: inherit;
   cursor: pointer;
 }
 
+:focus-visible {
+  outline: 2px solid var(--accent-emerald);
+  outline-offset: 2px;
+}
+
 ::selection {
-  color: #fff;
-  background: #687d59;
+  background: rgba(52, 211, 153, 0.28);
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
