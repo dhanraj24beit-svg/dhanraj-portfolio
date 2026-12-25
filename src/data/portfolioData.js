@@ -93,10 +93,11 @@ export const FEATURED_PROJECTS = [
   {
     id: "gridsense-ai",
     number: "01",
-    title: "GridSense AI",
-    subtitle: "Consumer Grievance Intelligence & Decision-Support Platform",
-    category: "AI · Full-Stack · Energy",
-    status: "Verified Prototype (Odisha Energy Hackathon PS6)",
+    title: "GridSense AI — Odisha Energy Hackathon (PS6)",
+    subtitle:
+      "Problem Statement 6 · Consumer Grievance Intelligence & Decision-Support Platform",
+    category: "Odisha Energy Hackathon 2027 · PS6 · AI & Full-Stack",
+    status: "PS6 Prototype · Verified",
     featured: true,
     problem:
       "Electricity distribution companies (DISCOMs) handle massive volumes of consumer complaints where critical safety emergencies risk getting buried in routine billing or metering queues.",
@@ -175,7 +176,7 @@ export const FEATURED_PROJECTS = [
     problem:
       "Grid planners need reliable 15-minute 11 kV feeder demand forecasts to balance load, while households need transparent, subsidy-accurate rooftop solar payback estimates.",
     solution:
-      "As part of Team Code Rushers, contributed to PS5 (Rooftop Solar Calculator for 12 Odisha cities with PVGIS 5.3 irradiance & net-metering math) and PS1 (LightGBM feeder demand forecasting, currently under active development).",
+      "As part of Team Code Rushers (alongside GridSense AI for PS6 above), contributed to PS5 (Rooftop Solar Calculator for 12 Odisha cities with PVGIS 5.3 irradiance & net-metering math) and PS1 (LightGBM feeder demand forecasting, currently under active development).",
     contribution:
       "Full-stack development & integration across FastAPI dashboards, calculation engines, and planner approval workflows.",
     architecture: [
@@ -346,6 +347,12 @@ export const EXPERIENCE_AND_ACHIEVEMENTS = {
     },
   ],
   achievements: [
+    {
+      year: "2026 – 2027",
+      title: "Odisha Energy Innovation Hackathon 2027 (Team Code Rushers)",
+      detail:
+        "Built GridSense AI for Problem Statement 6 (PS6 — Consumer Grievance Intelligence), alongside PS5 (Rooftop Solar Adoption Platform) and PS1 (Feeder Load Forecasting, in development).",
+    },
     {
       year: "2026",
       title: "Smart India Hackathon (SIH) 2026 Participant",
