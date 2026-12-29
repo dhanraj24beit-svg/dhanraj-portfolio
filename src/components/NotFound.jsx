@@ -1,6 +1,15 @@
 import { ArrowLeft, Terminal } from "lucide-react";
+import { useEffect } from "react";
 
 export default function NotFound() {
+  useEffect(() => {
+    document.title = "404 — Page Not Found | Dhanraj Jena";
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta) {
+      robotsMeta.setAttribute("content", "noindex, nofollow");
+    }
+  }, []);
+
   return (
     <main className="not-found-page">
       <div className="not-found-card">

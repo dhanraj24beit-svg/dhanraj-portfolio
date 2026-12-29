@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhanraj-portfolio-teal.vercel.app/sitemap.xml
