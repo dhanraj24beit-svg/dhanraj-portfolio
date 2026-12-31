@@ -1,3 +1,4 @@
+
 import { ArrowUpRight, Check, Copy, Mail, Send } from "lucide-react";
 import { useState } from "react";
 import { PROFILE } from "../data/portfolioData";
@@ -21,7 +22,6 @@ export default function ContactSection() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    // Honeypot spam check
     if (form.website.trim()) {
       setStatus({ type: "success", text: "Message received." });
       return;
@@ -35,10 +35,12 @@ export default function ContactSection() {
       setStatus({ type: "error", text: "Please enter your name (at least 2 characters)." });
       return;
     }
+
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setStatus({ type: "error", text: "Please enter a valid email address." });
       return;
     }
+
     if (message.length < 10) {
       setStatus({ type: "error", text: "Please write a message of at least 10 characters." });
       return;
@@ -47,7 +49,7 @@ export default function ContactSection() {
     setStatus({ type: "submitting", text: "Sending message..." });
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${PROFILE.email}`, {
+      const res = await fetch("https://formspree.io/f/maejkbpd", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -62,15 +64,17 @@ export default function ContactSection() {
       });
 
       if (!res.ok) throw new Error("Submission failed");
+
       setStatus({
         type: "success",
         text: "Thanks for reaching out! Your message has been sent.",
       });
+
       setForm({ name: "", email: "", message: "", website: "" });
     } catch {
       setStatus({
         type: "error",
-        text: "Direct form relay is unavailable right now. Use the email button on the left to send directly.",
+        text: "Unable to send your message right now. Please try again or use the email button.",
       });
     }
   };
@@ -105,21 +109,11 @@ export default function ContactSection() {
               </div>
 
               <div className="contact-socials">
-                <a
-                  href={PROFILE.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-secondary"
-                >
+                <a href={PROFILE.github} target="_blank" rel="noreferrer" className="btn btn-secondary">
                   <GitHubIcon size={15} />
                   GitHub <ArrowUpRight size={14} />
                 </a>
-                <a
-                  href={PROFILE.linkedin}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-secondary"
-                >
+                <a href={PROFILE.linkedin} target="_blank" rel="noreferrer" className="btn btn-secondary">
                   <LinkedInIcon size={15} />
                   LinkedIn <ArrowUpRight size={14} />
                 </a>
