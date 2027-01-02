@@ -16,7 +16,7 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/dhanraj-jena-140a3b426/",
   resumePath: "/Dhanraj_Jena_Resume.pdf",
   heroPortrait: "/images/dhanraj-hero.webp",
-  formalPortrait: "/images/dhanraj-formal.webp",
+  formalPortrait: "/images/dhanraj-about.webp",
 };
 
 export const ACADEMIC_HIGHLIGHTS = [
@@ -127,11 +127,39 @@ export const FEATURED_PROJECTS = [
       "Tailwind CSS",
     ],
     github: "https://github.com/dhanraj24beit-svg/GridSense-AI",
-    demo: null,
+    demo: "https://grid-sense-ai-navy.vercel.app/login",
+  },
+  {
+    id: "studymind-ai",
+    number: "02",
+    title: "StudyMind AI",
+    subtitle: "Personal Project · AI-Powered PDF to MCQ Generator",
+    category: "Personal Project · AI · Web Application",
+    status: "Personal Project · Live",
+    featured: true,
+    problem:
+      "Students reviewing dense PDF study material need a fast way to turn documents into structured multiple-choice practice questions.",
+    solution:
+      "Built StudyMind AI as a personal project — an AI-powered PDF to MCQ generator with user authentication (Sign Up / Login) deployed as a live web application.",
+    contribution:
+      "Designed, built, and deployed end-to-end as a solo personal project.",
+    architecture: [
+      "Authenticated web application with Sign Up and Login flows",
+      "AI-powered PDF to multiple-choice question (MCQ) generation workflow",
+      "Deployed live on Render",
+    ],
+    metrics: [
+      { label: "Type", value: "Personal Project" },
+      { label: "Focus", value: "PDF → MCQ Generation" },
+      { label: "Deployment", value: "Live on Render" },
+    ],
+    technologies: ["AI", "Web Application", "Authentication", "Render"],
+    github: "https://github.com/dhanraj24beit-svg/StudyMindAI",
+    demo: "https://studymindai-1.onrender.com/",
   },
   {
     id: "orca-marine",
-    number: "02",
+    number: "03",
     title: "ORCA Marine Intelligence",
     subtitle: "Multi-Agent Maritime Safety & Potential Fishing Zone System",
     category: "Smart India Hackathon · Multi-Agent · Full-Stack",
@@ -167,7 +195,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "odisha-energy-ps5-ps1",
-    number: "03",
+    number: "04",
     title: "Odisha Energy Innovation 2027 (PS1 & PS5)",
     subtitle: "Feeder Load Forecasting & Rooftop Solar Adoption Platform",
     category: "Energy Systems · ML · FastAPI",
@@ -194,7 +222,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "hawkeye-aar",
-    number: "04",
+    number: "05",
     title: "HawkEyeAAR — Simulation Review",
     subtitle: "After-Action Review & Timeline Replay for Counter-Drone Training",
     category: "Simulation · IndexedDB · TypeScript",
@@ -216,7 +244,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "ai-daily-planner",
-    number: "05",
+    number: "06",
     title: "AI Daily Planner (To-Do App)",
     subtitle: "LLM-Assisted Task Structuring & Daily Schedule Generator",
     category: "AI · Productivity · Winter Internship",
@@ -234,7 +262,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "campus-one",
-    number: "06",
+    number: "07",
     title: "Campus One — Android App",
     subtitle: "Collaborative Campus Hub for Events, Study Resources & Lost-and-Found",
     category: "Mobile · Android Studio",
@@ -252,7 +280,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "nagraj-ka-gola",
-    number: "07",
+    number: "08",
     title: "Nagraj Ka Gola",
     subtitle: "Multi-Level 2D Arcade Snake Game with Enemy AI",
     category: "Game Development · Python",
@@ -270,7 +298,7 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: "sports-website",
-    number: "08",
+    number: "09",
     title: "Sports Website",
     subtitle: "Full-Stack Sports Portal & Backend Integration",
     category: "Web Development · Full-Stack",

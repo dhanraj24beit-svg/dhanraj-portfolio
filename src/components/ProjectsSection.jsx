@@ -38,7 +38,7 @@ export default function ProjectsSection() {
 
           <div className="filter-tabs" role="tablist" aria-label="Project filter">
             {[
-              { id: "all", label: "All (8)" },
+              { id: "all", label: "All (9)" },
               { id: "featured", label: "Flagship Systems" },
               { id: "other", label: "Apps & Games" },
             ].map((tab) => (
@@ -114,6 +114,16 @@ export default function ProjectsSection() {
                     >
                       <Layers size={14} /> Architecture
                     </button>
+                    {project.demo && (
+                      <a
+                        className="btn-link accent"
+                        href={project.demo}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Live Demo <ExternalLink size={14} />
+                      </a>
+                    )}
                     {project.github && (
                       <a
                         className="btn-link accent"
@@ -164,6 +174,16 @@ export default function ProjectsSection() {
                   >
                     Details
                   </button>
+                  {project.demo && (
+                    <a
+                      className="btn-link accent"
+                      href={project.demo}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Live Demo <ExternalLink size={13} />
+                    </a>
+                  )}
                   {project.github && (
                     <a
                       className="btn-link accent"
@@ -252,16 +272,28 @@ export default function ProjectsSection() {
                 <span className="pulse-dot" aria-hidden="true" />
                 {selectedProject.status}
               </span>
-              {selectedProject.github && (
-                <a
-                  className="btn btn-primary"
-                  href={selectedProject.github}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Open Repository <ExternalLink size={14} />
-                </a>
-              )}
+              <div className="project-actions">
+                {selectedProject.demo && (
+                  <a
+                    className="btn btn-secondary"
+                    href={selectedProject.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo <ExternalLink size={14} />
+                  </a>
+                )}
+                {selectedProject.github && (
+                  <a
+                    className="btn btn-primary"
+                    href={selectedProject.github}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Open Repository <ExternalLink size={14} />
+                  </a>
+                )}
+              </div>
             </div>
           </div>
         </div>
